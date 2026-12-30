@@ -1,0 +1,25 @@
+# Gradle / build outputs
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+
+# Signing keys (NEVER commit)
+*.jks
+*.keystore
+signing.properties
+
+# Proprietary / copyrighted Yamaha samples (NEVER commit)
+Yamaha DD-65.zip
+Yamaha*DD-65*
+dd65_wav/
+user_samples/
+custom_samples/
+*.log
+
+# OS noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6072 @@
+[
+  {
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "bpm": 81,
+    "bars": 8,
+    "beatsPerBar": 4.0,
+    "blurb": "Бочка на 1 і 2, малий-акцент на 3, четверта доля — пауза. Навчіться тримати паузу.",
+    "notes": [
+      {
+        "beat": 0.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 4.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 8.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 12.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 16.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 20.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 24.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 28.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 31.0,
+        "lane": "crash",
+        "vclass": "A"
+      }
+    ]
+  },
+  {
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "bpm": 124,
+    "bars": 12,
+    "beatsPerBar": 4.0,
+    "blurb": "Чотири бочки в такті + акценти на флор-томі (2 і 4). Простий каркас для двох кінцівок.",
+    "notes": [
+      {
+        "beat": 0.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 1.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 3.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 5.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 7.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 9.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 11.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 13.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "tom_floor",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.5,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 16.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 17.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 19.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 21.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 23.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 25.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 27.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 29.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "tom_floor",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.5,
+        "lane": "tom_floor",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 31.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.5,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 32.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 33.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 35.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 37.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 39.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 41.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 43.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 45.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "tom_floor",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.5,
+        "lane": "tom_floor",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 47.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.5,
+        "lane": "tom_floor",
+        "vclass": "A"
+      }
+    ]
+  },
+  {
+    "title": "Another One Bites the Dust",
+    "artist": "Queen",
+    "bpm": 110,
+    "bars": 12,
+    "beatsPerBar": 4.0,
+    "blurb": "Рівні вісімки на хет, малий на 2/4 і синкопована бочка.",
+    "notes": [
+      {
+        "beat": 0.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "crash",
+        "vclass": "A"
+      },
+      {
+        "beat": 44.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.5,
+        "lane": "hihat",
+        "vclass": "N"
+      }
+    ]
+  },
+  {
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "bpm": 117,
+    "bars": 12,
+    "beatsPerBar": 4.0,
+    "blurb": "Чотири бочки на такт, акцентований малий, рівний хет. Тренує стабільність.",
+    "notes": [
+      {
+        "beat": 0.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 1.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 3.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 5.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 7.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 9.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 11.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 13.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 15.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 17.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 19.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 21.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 23.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 25.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 27.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 29.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 31.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 33.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 35.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 37.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 39.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 41.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 43.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 45.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.75,
+        "lane": "snare",
+        "vclass": "N"
+      }
+    ]
+  },
+  {
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "bpm": 94,
+    "bars": 12,
+    "beatsPerBar": 4.0,
+    "blurb": "Рок-біт; на кожному 4-му такті — простий філ по томах від високого до флору.",
+    "notes": [
+      {
+        "beat": 0.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 0.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 4.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 8.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "tom_hi",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.5,
+        "lane": "tom_hi",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "tom_mid",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.5,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 16.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 16.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 20.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 24.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "tom_hi",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.5,
+        "lane": "tom_hi",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.0,
+        "lane": "tom_mid",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.5,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 32.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 32.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 36.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 40.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "tom_hi",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.5,
+        "lane": "tom_hi",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "tom_mid",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.5,
+        "lane": "tom_floor",
+        "vclass": "A"
+      }
+    ]
+  },
+  {
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "bpm": 116,
+    "bars": 16,
+    "beatsPerBar": 4.0,
+    "blurb": "Драйвовий рок. Після філу — Crash акцентом на «раз» (тренує перехід на тарілку).",
+    "notes": [
+      {
+        "beat": 0.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 0.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 4.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 8.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "tom_mid",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.5,
+        "lane": "tom_mid",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 15.25,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.5,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 15.75,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.0,
+        "lane": "crash",
+        "vclass": "A"
+      },
+      {
+        "beat": 16.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 16.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 20.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 24.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "tom_mid",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.5,
+        "lane": "tom_mid",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 31.25,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.5,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 31.75,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.0,
+        "lane": "crash",
+        "vclass": "A"
+      },
+      {
+        "beat": 32.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 32.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 36.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 40.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "tom_mid",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.5,
+        "lane": "tom_mid",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 47.25,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.5,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.5,
+        "lane": "tom_floor",
+        "vclass": "A"
+      },
+      {
+        "beat": 47.75,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 48.0,
+        "lane": "crash",
+        "vclass": "A"
+      },
+      {
+        "beat": 48.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 48.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 48.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 49.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 49.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 49.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 49.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 50.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 50.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 50.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 50.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 51.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 51.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 51.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 52.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 52.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 52.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 53.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 53.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 53.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 53.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 54.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 54.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 54.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 54.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 55.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 55.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 55.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 56.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 56.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 56.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 57.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 57.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 57.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 57.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 58.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 58.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 58.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 58.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 59.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 59.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 59.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 60.0,
+        "lane": "crash",
+        "vclass": "A"
+      },
+      {
+        "beat": 60.0,
+        "lane": "hihat",
+        "vclass": "A"
+      },
+      {
+        "beat": 60.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 60.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 61.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 61.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 61.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 61.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 62.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 62.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 62.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 62.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 63.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 63.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 63.5,
+        "lane": "hihat",
+        "vclass": "N"
+      }
+    ]
+  },
+  {
+    "title": "Zombie",
+    "artist": "The Cranberries",
+    "bpm": 84,
+    "bars": 12,
+    "beatsPerBar": 4.0,
+    "blurb": "Бочка на 1 та на «і» після 3 — класична зміщена бочка.",
+    "notes": [
+      {
+        "beat": 0.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.0,
+        "lane": "crash",
+        "vclass": "A"
+      },
+      {
+        "beat": 16.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.0,
+        "lane": "crash",
+        "vclass": "A"
+      },
+      {
+        "beat": 32.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "crash",
+        "vclass": "A"
+      },
+      {
+        "beat": 44.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "snare",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.5,
+        "lane": "hihat",
+        "vclass": "N"
+      }
+    ]
+  },
+  {
+    "title": "Feel Good Inc. Groove",
+    "artist": "Gorillaz",
+    "bpm": 138,
+    "bars": 12,
+    "beatsPerBar": 4.0,
+    "blurb": "Тихі ghost-ноти (g) між акцентами малого (A) — тренування динаміки. Ghost = velocity 20–55.",
+    "notes": [
+      {
+        "beat": 0.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 0.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 1.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 1.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 1.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 2.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 2.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 3.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 3.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 3.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 4.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 4.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 5.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 5.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 5.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 6.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 6.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 7.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 7.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 7.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 8.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 8.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 9.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 9.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 9.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 10.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 10.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 11.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 11.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 11.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 12.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 12.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 13.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 13.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 13.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 14.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 14.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 15.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 15.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 15.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 16.0,
+        "lane": "crash",
+        "vclass": "A"
+      },
+      {
+        "beat": 16.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 16.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 17.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 17.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 17.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 18.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 18.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 19.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 19.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 19.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 20.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 20.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 21.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 21.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 21.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 22.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 22.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 23.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 23.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 23.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 24.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 24.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 25.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 25.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 25.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 26.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 26.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 27.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 27.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 27.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 28.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 28.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 29.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 29.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 29.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 30.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 30.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 31.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 31.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 31.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 32.0,
+        "lane": "crash",
+        "vclass": "A"
+      },
+      {
+        "beat": 32.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 32.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 33.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 33.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 33.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 34.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 34.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 35.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 35.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 35.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 36.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 36.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 37.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 37.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 37.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 38.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 38.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 39.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 39.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 39.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 40.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 40.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 41.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 41.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 41.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 42.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 42.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 43.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 43.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 43.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 44.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.0,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 44.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 45.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 45.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.5,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 45.75,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 46.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.25,
+        "lane": "kick",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 46.5,
+        "lane": "snare",
+        "vclass": "G"
+      },
+      {
+        "beat": 47.0,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.0,
+        "lane": "snare",
+        "vclass": "A"
+      },
+      {
+        "beat": 47.5,
+        "lane": "hihat",
+        "vclass": "N"
+      },
+      {
+        "beat": 47.75,
+        "lane": "snare",
+        "vclass": "G"
+      }
+    ]
+  }
+]
